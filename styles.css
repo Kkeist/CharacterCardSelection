@@ -177,9 +177,9 @@ body {
   left: -8px;
 }
 
-/* 法律说明链接：主页最上面一行小字，和最下面的署名块隔在页面两端 */
+/* 法律说明链接：署名框紧上方一行小字，和框之间留半行 */
 .legal-line {
-  margin: 0;
+  margin: 0 0 0.5em;
   font-size: 0.72rem;
   line-height: 1.5;
   text-align: left;
