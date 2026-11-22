@@ -177,6 +177,31 @@ body {
   left: -8px;
 }
 
+/* 法律说明链接：主页最上面一行小字，和最下面的署名块隔在页面两端 */
+.legal-line {
+  margin: 0;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.legal-link {
+  position: relative;
+  display: inline-block;
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.legal-link::after {
+  content: '';
+  position: absolute;
+  top: -14px;
+  right: -8px;
+  bottom: -14px;
+  left: -8px;
+}
+
 /* 随机全部按钮（置于分类之前） */
 .random-all-btn {
   display: block;
